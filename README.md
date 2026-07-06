@@ -15,7 +15,8 @@
 
 ## Preview
 
-<!-- screenshots / video here -->
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/c4b33ed7-915d-49a4-955d-4e84f1a92894" />
+
 
 ---
 
